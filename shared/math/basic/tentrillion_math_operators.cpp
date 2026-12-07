@@ -85,37 +85,37 @@ tentrillion_vector &tentrillion_vector::operator-=(const float &other){
 tentrillion_vector &tentrillion_vector::operator/=(const float &other){
 	TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE_R_F(/=, other)}
 
-tentrillion_vector tentrillion_vector::operator*(const float &other) {
+tentrillion_vector tentrillion_vector::operator*(const float &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE_F(*, other);
 }
 
-tentrillion_vector tentrillion_vector::operator/(const float &other) {
+tentrillion_vector tentrillion_vector::operator/(const float &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE_F(/, other);
 }
 
-tentrillion_vector tentrillion_vector::operator+(const float &other) {
+tentrillion_vector tentrillion_vector::operator+(const float &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE_F(+, other);
 }
 
-tentrillion_vector tentrillion_vector::operator-(const float &other) {
+tentrillion_vector tentrillion_vector::operator-(const float &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE_F(-, other);
 }
 
 tentrillion_vector
-tentrillion_vector::operator*(const tentrillion_vector &other) {
+tentrillion_vector::operator*(const tentrillion_vector &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE(*, other);
 }
 tentrillion_vector
-tentrillion_vector::operator-(const tentrillion_vector &other) {
+tentrillion_vector::operator-(const tentrillion_vector &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE(-, other);
 }
 
 tentrillion_vector
-tentrillion_vector::operator+(const tentrillion_vector &other) {
+tentrillion_vector::operator+(const tentrillion_vector &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE(-, other);
 }
 
 tentrillion_vector
-tentrillion_vector::operator/(const tentrillion_vector &other) {
+tentrillion_vector::operator/(const tentrillion_vector &other) const {
 	return TENTRILLION_CREATE_OPERATOR_OVERLOAD_TEMPLATE(/, other);
 }

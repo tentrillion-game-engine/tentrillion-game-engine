@@ -11,11 +11,11 @@ tenvulkan_queue::tenvulkan_queue(tenvulkan *tenvulkan)
 
 tenvulkan_queue::tenvulkan_queue_creation_result
 tenvulkan_queue::create_vk_queue(VkPhysicalDevice vk_physical_device,
-								 const int &flag, const float &queue_priority) {
-	VkPhysicalDeviceFeatures2 phys_features =
+								 const int &flag, const float &queue_priority) const {
+	const VkPhysicalDeviceFeatures2 phys_features =
 		get_device_features(vk_physical_device);
-	auto properties =
-		this->get_physical_device_queue_family_properties(vk_physical_device);
+	const auto properties =
+		get_physical_device_queue_family_properties(vk_physical_device);
 
 	if (!phys_features.features.geometryShader)
 		return tenvulkan_queue_creation_result::GeometryShaderNotSupported;
@@ -29,7 +29,6 @@ tenvulkan_queue::create_vk_queue(VkPhysicalDevice vk_physical_device,
 				.queueFamilyIndex = i,
 				.queueCount = 1,
 				.pQueuePriorities = &queue_priority};
-			// TODO
 		}
 	}
 
@@ -38,7 +37,7 @@ tenvulkan_queue::create_vk_queue(VkPhysicalDevice vk_physical_device,
 
 std::vector<VkQueueFamilyProperties2>
 tenvulkan_queue::get_physical_device_queue_family_properties(
-	VkPhysicalDevice vk_physical_device) const {
+	const VkPhysicalDevice& vk_physical_device) {
 	uint32_t queue_family_count{0};
 	vkGetPhysicalDeviceQueueFamilyProperties2(vk_physical_device,
 											  &queue_family_count, nullptr);

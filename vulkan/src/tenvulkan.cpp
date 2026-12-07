@@ -1,6 +1,7 @@
 #include "tenvulkan.hpp"
 #include "tentrillion_constants.hpp"
 #include "tenvulkan_device.hpp"
+#include "tenvulkan_errors.hpp"
 #include "tenvulkan_queue.hpp"
 #include <algorithm>
 #include <cstdint>
@@ -21,11 +22,11 @@
 
 tenvulkan::tenvulkan() {
 #ifdef __linux__
-	if (auto xdg_session_type = std::getenv("XDG_SESSION_TYPE");
+	if (const auto xdg_session_type = std::getenv("XDG_SESSION_TYPE");
 		xdg_session_type == nullptr) {
-		throw tentrillion_no_xdg_session(
-			"The TenTrillion does not support non-xdg sessions.");
-	} else if (strcmp(xdg_session_type, "wayland") == 0)
+		this->windowing_manager =
+			tenvulkan_windowing_manager::NoWindowingManagerSpecified;
+	} else if (!strcmp(xdg_session_type, "wayland"))
 		this->windowing_manager = tenvulkan_windowing_manager::Wayland;
 	else
 		this->windowing_manager = tenvulkan_windowing_manager::XWindowSystem;
@@ -43,7 +44,7 @@ tenvulkan::~tenvulkan() {
 	vkDestroyInstance(this->vk_instance, nullptr);
 }
 
-bool check_extension(
+static bool check_extension(
 	std::vector<VkExtensionProperties> &vk_extension_properties,
 	const char *ext_name) {
 	return std::find_if_not(
@@ -68,7 +69,7 @@ void tenvulkan::vk_select_extensions(
 		this->is_acquire_drm = tenvulkan_drm_control::NoControl;
 	} else {
 		if (this->is_acquire_drm ==
-				tenvulkan::tenvulkan_drm_control::X11DisplayControl &&
+				tenvulkan_drm_control::X11DisplayControl &&
 			this->windowing_manager == tenvulkan_windowing_manager::Wayland) {
 			// If the current session is detected as Wayland, do not
 			// use the declining in functionality X11 extension.
@@ -76,14 +77,14 @@ void tenvulkan::vk_select_extensions(
 			// extension will still be supported.
 
 			this->is_acquire_drm =
-				tenvulkan::tenvulkan_drm_control::DirectRenderingManagerControl;
+				tenvulkan_drm_control::DirectRenderingManagerControl;
 		}
 
 		switch (this->is_acquire_drm) {
-		case tenvulkan::tenvulkan_drm_control::DirectRenderingManagerControl:
+		case tenvulkan_drm_control::DirectRenderingManagerControl:
 			instance_extensions.push_back(VK_KHR_DRM_EXTENSION_NAME);
 			break;
-		case tenvulkan::tenvulkan_drm_control::X11DisplayControl:
+		case tenvulkan_drm_control::X11DisplayControl:
 			instance_extensions.push_back(VK_KHR_DRM_X11_EXTENSION_NAME);
 			break;
 		default:

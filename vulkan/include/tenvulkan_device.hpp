@@ -1,6 +1,7 @@
 #ifndef TENTRILLIONGAMEENGINE_TENVULKANDEVICE_HPP
 #define TENTRILLIONGAMEENGINE_TENVULKANDEVICE_HPP
 
+#include <array>
 #include <cstdint>
 #include <vector>
 #include <volk.h>
@@ -14,6 +15,13 @@ struct m_tenvulkan_device {
 	VkDevice vk_device;
 	VkPhysicalDevice vk_physical_device;
 	uint32_t vk_device_id;
+};
+
+struct tenvulkan_physical_device_properties {
+	VkDriverId driver_identification;
+#ifdef __linux__
+	bool physical_device_supports_drm;
+#endif
 };
 
 /**
@@ -98,7 +106,7 @@ class tenvulkan_device {
 	 * available.
 	 * @return VkPhysicalDevice The fetched VkPhysicalDevice.
 	 */
-	VkPhysicalDevice fetch_vk_physical_device(const uint32_t &device_id);
+	[[nodiscard]] VkPhysicalDevice fetch_vk_physical_device(const uint32_t &device_id) const;
 
 	/**
 	 * TenVulkan reference, must be passed down when constructing the
@@ -123,7 +131,7 @@ class tenvulkan_device {
 	 * VkDevice, the VkPhysicalDevice which are devices that are usable for
 	 * rendering.
 	 */
-	std::vector<VkPhysicalDevice> vk_physical_devices;
+	std::vector<VkPhysicalDevice> vk_physical_devices{};
 };
 
 #endif

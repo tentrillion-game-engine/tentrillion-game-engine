@@ -21,5 +21,5 @@ target_include_directories(${TENTRILLION_VULKAN_LIBRARY} PUBLIC
       $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
       $<INSTALL_INTERFACE:/include/vulkan>
 )
-target_link_libraries(${TENTRILLION_VULKAN_LIBRARY} glfw volk::volk)
+target_link_libraries(${TENTRILLION_VULKAN_LIBRARY} glfw volk::volk ${CMAKE_DL_LIBS} ${TENTRILLION_BASIC_MATH_LIBRARY})
 target_compile_definitions(${TENTRILLION_VULKAN_LIBRARY} PUBLIC TENTRILLION_VULKAN)

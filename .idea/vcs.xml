@@ -2,8 +2,9 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/libs/glfw" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/compat/libs/SDL-1.2" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/libs/json" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/libs/tentrillion-customary-glfw" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/vulkan/libs/Vulkan-Headers" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/vulkan/libs/volk" vcs="Git" />
   </component>

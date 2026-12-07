@@ -58,14 +58,16 @@ target_include_directories(${TENTRILLION_ERROR_REPORTER} PUBLIC errors/include)
 
 set(TENTRILLION_SHARED_TARGETS
   ${CMAKE_SOURCE_DIR}/shared/src/tentrillion_window.cpp
-  ${CMAKE_SOURCE_DIR}/shared/src/tentrillion_math.cpp
-  ${CMAKE_SOURCE_DIR}/shared/src/tentrillion_math_operators.cpp
 )
 
 set(TENTRILLION_SHARED_INCLUDES
-  $<BUILD_INTERFACE:${CMAKE_SOURCE_DIR}/shared/include>
-  $<INSTALL_INTERFACE:shared/include>
+        $<BUILD_INTERFACE:${CMAKE_SOURCE_DIR}/shared/include>
+        $<BUILD_INTERFACE:${CMAKE_SOURCE_DIR}/shared/math/basic>
+        $<INSTALL_INTERFACE:shared/include>
+        $<INSTALL_INTERFACE:shared/math/basic>
 )
+
+add_subdirectory(shared/math)
 
 if(${TENTRILLION_COMPILE_VULKAN})
   add_subdirectory(vulkan)

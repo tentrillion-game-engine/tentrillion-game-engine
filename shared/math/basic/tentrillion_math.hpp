@@ -105,49 +105,49 @@ class tentrillion_vector {
 	 * @brief Addition with another Vector.
 	 *
 	 */
-	tentrillion_vector operator+(const tentrillion_vector &other);
+	tentrillion_vector operator+(const tentrillion_vector &other) const;
 
 	/**
 	 * @brief Addition with a float.
 	 *
 	 */
-	tentrillion_vector operator+(const float &other);
+	tentrillion_vector operator+(const float &other) const;
 
 	/**
 	 * @brief Subtraction with another Vector.
 	 *
 	 */
-	tentrillion_vector operator-(const tentrillion_vector &other);
+	tentrillion_vector operator-(const tentrillion_vector &other) const;
 
 	/**
 	 * @brief Subtraction with a float.
 	 *
 	 */
-	tentrillion_vector operator-(const float &other);
+	tentrillion_vector operator-(const float &other) const;
 
 	/**
 	 * @brief Division with another Vector.
 	 *
 	 */
-	tentrillion_vector operator/(const tentrillion_vector &other);
+	tentrillion_vector operator/(const tentrillion_vector &other) const;
 
 	/**
 	 * @brief Division with a float.
 	 *
 	 */
-	tentrillion_vector operator/(const float &other);
+	tentrillion_vector operator/(const float &other) const;
 
 	/**
 	 * @brief Multiplication with another Vector.
 	 *
 	 */
-	tentrillion_vector operator*(const tentrillion_vector &other);
+	tentrillion_vector operator*(const tentrillion_vector &other) const;
 
 	/**
 	 * @brief Multiplication with a float.
 	 *
 	 */
-	tentrillion_vector operator*(const float &other);
+	tentrillion_vector operator*(const float &other) const;
 
 	/**
 	 * @brief Addition with another Vector.

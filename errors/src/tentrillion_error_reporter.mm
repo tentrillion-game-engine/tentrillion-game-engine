@@ -1,3 +1,5 @@
+#ifdef __APPLE__
+
 #import "tentrillion_error_reporter.hpp"
 #include <AppKit/AppKit.h>
 #include <AppKit/NSAlert.h>
@@ -60,3 +62,5 @@ int main(int argc, char *argv[]) {
 
 	return 0;
 }
+
+#endif

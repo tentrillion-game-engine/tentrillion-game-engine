@@ -31,7 +31,7 @@ class tenvulkan_queue {
 	 */
 	tenvulkan_queue_creation_result
 	create_vk_queue(VkPhysicalDevice vk_physical_device, const int &flag,
-					const float &queue_priority);
+					const float &queue_priority) const;
 
   private:
 	tenvulkan *m_tenvulkan;
@@ -42,9 +42,9 @@ class tenvulkan_queue {
 	 * @param vk_physical_device
 	 * @return VkQueueFamilyProperties2
 	 */
-	std::vector<VkQueueFamilyProperties2>
+	static std::vector<VkQueueFamilyProperties2>
 	get_physical_device_queue_family_properties(
-		VkPhysicalDevice vk_physical_device) const;
+		const VkPhysicalDevice& vk_physical_device) ;
 
 	/**
 	 * @brief The current Vulkan Queue Family set. The TenTrillion will

@@ -50,14 +50,14 @@ class tenvulkan {
 	 * @return tenvulkan::tenvulkan_windowing_manager& Reference to the enum
 	 * that points out the current windowing manager.
 	 */
-	tenvulkan::tenvulkan_windowing_manager &get_windowing_manager() {
+	tenvulkan_windowing_manager &get_windowing_manager() {
 		return this->windowing_manager;
 	}
 
 	// Sets if the TenTrillion should acquire the current DRM display.
 	// This will be make the TenTrillion faster, but should be specified by the
 	// application in use case.
-	void set_is_acquire_drm(const tenvulkan::tenvulkan_drm_control &is_acquire);
+	void set_is_acquire_drm(const tenvulkan_drm_control &is_acquire) {this->is_acquire_drm = is_acquire;}
 #endif
 
   private:
@@ -87,17 +87,17 @@ class tenvulkan {
 	/**
 	 * The application information for the Vulkan implementation.
 	 */
-	VkApplicationInfo vk_app_info;
+	VkApplicationInfo vk_app_info{};
 
 	/**
 	 * This is the information about the Vulkan creation.
 	 */
-	VkInstanceCreateInfo vk_instance_info;
+	VkInstanceCreateInfo vk_instance_info{};
 
 	/**
 	 * The current Vulkan Instance.
 	 */
-	VkInstance vk_instance;
+	VkInstance vk_instance{};
 
 #ifdef __linux__
 	// Flag for if the TenTrillion should acquire the DRM display and takeover
