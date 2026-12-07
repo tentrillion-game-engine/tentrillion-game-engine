@@ -6,8 +6,6 @@
 #ifndef TENTRILLIONGAMEENGINE_TENTRILLIONMATH_HPP
 #define TENTRILLIONGAMEENGINE_TENTRILLIONMATH_HPP
 
-#include <cmath>
-
 /**
  * @brief The TenTrillion Basic Math Class.
  *
@@ -26,12 +24,6 @@ class tentrillion_basic_math {
 	 */
 	template <typename T> static T clamp(T value, T min, T max);
 };
-
-/**
- * @brief TenTrillion Vector Operations.
- * TODO: Also add typename T for the Vector itself, further making the compiler
- * optimize the code.
- */
 
 class tentrillion_vector {
   public:
@@ -66,7 +58,7 @@ class tentrillion_vector {
 	 *
 	 * @return tentrillion_vector The normalized Vector, or a Unit Vector.
 	 */
-	tentrillion_vector normalize();
+	tentrillion_vector normalize() const;
 
 	/**
 	 * @brief Get the length of the specified Vector in use for normalization
@@ -90,7 +82,7 @@ class tentrillion_vector {
 	 * @param other The other Vector.
 	 * @return tentrillion_vector The cross product of the two Vectors.
 	 */
-	tentrillion_vector cross(const tentrillion_vector &other);
+	tentrillion_vector cross(const tentrillion_vector &other) const;
 
 	/**
 	 * @brief Calculate the angle between two Vectors.
@@ -103,99 +95,95 @@ class tentrillion_vector {
 
 	/**
 	 * @brief Addition with another Vector.
-	 *
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
 	 */
-	tentrillion_vector operator+(const tentrillion_vector &other) const;
-
-	/**
-	 * @brief Addition with a float.
-	 *
-	 */
-	tentrillion_vector operator+(const float &other) const;
-
-	/**
-	 * @brief Subtraction with another Vector.
-	 *
-	 */
-	tentrillion_vector operator-(const tentrillion_vector &other) const;
-
-	/**
-	 * @brief Subtraction with a float.
-	 *
-	 */
-	tentrillion_vector operator-(const float &other) const;
-
-	/**
-	 * @brief Division with another Vector.
-	 *
-	 */
-	tentrillion_vector operator/(const tentrillion_vector &other) const;
-
-	/**
-	 * @brief Division with a float.
-	 *
-	 */
-	tentrillion_vector operator/(const float &other) const;
-
-	/**
-	 * @brief Multiplication with another Vector.
-	 *
-	 */
-	tentrillion_vector operator*(const tentrillion_vector &other) const;
-
-	/**
-	 * @brief Multiplication with a float.
-	 *
-	 */
-	tentrillion_vector operator*(const float &other) const;
-
-	/**
-	 * @brief Addition with another Vector.
-	 *
-	 */
-	tentrillion_vector &operator+=(const tentrillion_vector &other);
-
-	/**
-	 * @brief Addition with a float.
-	 *
-	 */
-	tentrillion_vector &operator+=(const float &other);
+	friend tentrillion_vector operator+(const tentrillion_vector &lhs,
+										const tentrillion_vector &rhs) {
+		return {lhs.x_position + rhs.x_position,
+				lhs.y_position + rhs.y_position,
+				lhs.z_position + rhs.z_position};
+	}
 
 	/**
 	 * @brief Subtraction with another Vector.
-	 *
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
 	 */
-	tentrillion_vector &operator-=(const tentrillion_vector &other);
-
-	/**
-	 * @brief Subtraction with a float.
-	 *
-	 */
-	tentrillion_vector &operator-=(const float &other);
+	friend tentrillion_vector operator-(const tentrillion_vector &lhs,
+										const tentrillion_vector &rhs) {
+		return {lhs.x_position - rhs.x_position,
+				lhs.y_position - rhs.y_position,
+				lhs.z_position - rhs.z_position};
+	}
 
 	/**
 	 * @brief Division with another Vector.
-	 *
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
 	 */
-	tentrillion_vector &operator/=(const tentrillion_vector &other);
-
-	/**
-	 * @brief Division with a float.
-	 *
-	 */
-	tentrillion_vector &operator/=(const float &other);
+	friend tentrillion_vector operator/(const tentrillion_vector &lhs,
+										const tentrillion_vector &rhs) {
+		return {lhs.x_position / rhs.x_position,
+				lhs.y_position / rhs.y_position,
+				lhs.z_position / rhs.z_position};
+	}
 
 	/**
 	 * @brief Multiplication with another Vector.
-	 *
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
 	 */
-	tentrillion_vector &operator*=(const tentrillion_vector &other);
+	friend tentrillion_vector operator*(const tentrillion_vector &lhs,
+										const tentrillion_vector &rhs) {
+		return {lhs.x_position * rhs.x_position,
+				lhs.y_position * rhs.y_position,
+				lhs.z_position * rhs.z_position};
+	}
+
+	/**
+	 * @brief Addition with a float.
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
+	 */
+	friend tentrillion_vector operator+(const tentrillion_vector &lhs,
+										const float &rhs) {
+		return {lhs.x_position + rhs, lhs.y_position + rhs,
+				lhs.z_position + rhs};
+	}
+
+	/**
+	 * @brief Subtraction with a float.
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
+	 */
+	friend tentrillion_vector operator-(const tentrillion_vector &lhs,
+										const float &rhs) {
+		return {lhs.x_position - rhs, lhs.y_position - rhs,
+				lhs.z_position - rhs};
+	}
+
+	/**
+	 * @brief Division with a float.
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
+	 */
+	friend tentrillion_vector operator/(const tentrillion_vector &lhs,
+										const float &rhs) {
+		return {lhs.x_position / rhs, lhs.y_position / rhs,
+				lhs.z_position / rhs};
+	}
 
 	/**
 	 * @brief Multiplication with a float.
-	 *
+	 * @param lhs Left-side operator.
+	 * @param rhs Right-side operator.
 	 */
-	tentrillion_vector &operator*=(const float &other);
+	friend tentrillion_vector operator*(const tentrillion_vector &lhs,
+										const float &rhs) {
+		return {lhs.x_position * rhs, lhs.y_position * rhs,
+				lhs.z_position * rhs};
+	}
 };
 
 /**

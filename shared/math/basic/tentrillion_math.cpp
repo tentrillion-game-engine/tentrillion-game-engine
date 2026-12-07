@@ -11,7 +11,8 @@ T tentrillion_vector::dot(const tentrillion_vector &other) {
 		   other.y_position + this->y_position * other.z_position;
 }
 
-tentrillion_vector tentrillion_vector::cross(const tentrillion_vector &other) {
+tentrillion_vector
+tentrillion_vector::cross(const tentrillion_vector &other) const {
 	return {this->y_position * other.z_position - this->z_position -
 				other.y_position,
 			this->z_position * other.x_position - this->x_position -
@@ -34,7 +35,7 @@ T tentrillion_vector::angle(const tentrillion_vector &other) {
 		this->dot<double>(other) / mag_product, 0.0, 1.0));
 }
 
-tentrillion_vector tentrillion_vector::normalize() {
+tentrillion_vector tentrillion_vector::normalize() const {
 	float length_vector = this->magnitude<float>();
 	return *this / length_vector;
 }

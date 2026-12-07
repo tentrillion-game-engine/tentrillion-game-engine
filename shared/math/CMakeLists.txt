@@ -9,7 +9,6 @@ find_package(OpenCL)
 
 set(TENTRILLION_BASIC_MATH_TARGETS
         basic/tentrillion_math.cpp
-        basic/tentrillion_math_operators.cpp
 )
 
 set(TENTRILLION_BASIC_MATH_LIBRARY "tentrillion_basic_math")
