@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="TenTrillionGameEngine" targetName="compatibility" folderName="ExternalProjectTargets/compatibility" />
+      <config projectName="TenTrillionGameEngine" targetName="tentrillion_error_reporter" />
+      <config projectName="TenTrillionGameEngine" targetName="glfw" folderName="GLFW3" />
+      <config projectName="TenTrillionGameEngine" targetName="volk" />
+      <config projectName="TenTrillionGameEngine" targetName="tenditor" />
+      <config projectName="TenTrillionGameEngine" targetName="uninstall" folderName="GLFW3" />
+      <config projectName="TenTrillionGameEngine" targetName="tentrillionvulkan" />
+      <config projectName="TenTrillionGameEngine" targetName="tentrillion_math" />
+      <config projectName="TenTrillionGameEngine" targetName="update_mappings" folderName="GLFW3" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="false" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="default" PROFILE_DISPLAY_NAME="Default Darwin Configuration" ENABLED="true" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/darwin" />
+      <configuration PROFILE_NAME="release" PROFILE_DISPLAY_NAME="Release" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/release" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="adcd9c18-985b-462e-943a-a3fdb75b1955" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CMakePresets.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/math/macosx/metal-cpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/math/macosx/vectors.metal" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/shared/math/src/tentrillion_math.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitmodules" beforeDir="false" afterPath="$PROJECT_DIR$/.gitmodules" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/QtSettings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/QtSettings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/discord.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/tentrillion-game-engine.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/tentrillion-game-engine.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shared/math/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/shared/math/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shared/math/basic/tentrillion_math.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/shared/math/basic/tentrillion_math.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/shared/math/include/tentrillion_math.hpp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:default" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Thefirey33&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/tentrillion-game-engine/tentrillion-game-engine.git&quot;,
+    &quot;accountId&quot;: &quot;891f2992-9aa6-4282-801d-d218dc70cf60&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000001017721627" />
+      <entry key="S10" value="1.0008467777066559" />
+      <entry key="S30" value="1.4927938690969305" />
+      <entry key="S60" value="3.772286298525871" />
+      <entry key="M2" value="9.88412208532182" />
+      <entry key="M5" value="31.515573715931403" />
+      <entry key="M10" value="55.270672748861855" />
+      <entry key="M15" value="68.02240161462643" />
+      <entry key="M30" value="84.52568602954052" />
+      <entry key="H1" value="94.55035933702403" />
+      <entry key="H2" value="100.08413671862765" />
+      <entry key="H4" value="102.99258508721088" />
+      <entry key="D1" value="105.49174000855103" />
+      <entry key="W1" value="105.92721739704149" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.5439315555772144E-73" />
+      <entry key="S2" value="8.919469766995896E-19" />
+      <entry key="S5" value="8.695436354274116E-8" />
+      <entry key="S10" value="4.1327898284475984E-4" />
+      <entry key="S30" value="0.11919121810387122" />
+      <entry key="S60" value="0.5618068804922908" />
+      <entry key="M2" value="1.7677158000864899" />
+      <entry key="M5" value="6.23000934975769" />
+      <entry key="M10" value="11.55255068898277" />
+      <entry key="M15" value="14.560361786319456" />
+      <entry key="M30" value="18.581614102277136" />
+      <entry key="H1" value="21.086789766604685" />
+      <entry key="H2" value="22.48815057414168" />
+      <entry key="H4" value="23.229693883713388" />
+      <entry key="D1" value="23.86956781705261" />
+      <entry key="W1" value="23.98131600871584" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.17313868351386558" />
+      <entry key="MS500" value="0.7041721134560404" />
+      <entry key="S2" value="0.9160511105317987" />
+      <entry key="S5" value="0.9655348603253676" />
+      <entry key="S10" value="0.983822424613106" />
+      <entry key="S30" value="1.5991401839059534" />
+      <entry key="S60" value="4.312964894160244" />
+      <entry key="M2" value="11.622246338808633" />
+      <entry key="M5" value="37.70563368899645" />
+      <entry key="M10" value="66.78565195919424" />
+      <entry key="M15" value="82.55091455495594" />
+      <entry key="M30" value="103.08676028954073" />
+      <entry key="H1" value="115.62542520378953" />
+      <entry key="H2" value="122.5660163139934" />
+      <entry key="H4" value="126.21903494326197" />
+      <entry key="D1" value="129.36075151659978" />
+      <entry key="W1" value="129.90845354252687" />
+    </decayedShown>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2026" />
+    <option name="minorVersion" value="3.1" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3NF4no3WpKO2DxvWhosHlEEa2h3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;CidrDebugProfileConversion262&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;vulkan-implementation&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RunManager" selected="CMake Application.tentrillion_math">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="compatibility" type="CMakeRunConfiguration" factoryName="Application" folderName="ExternalProjectTargets/compatibility" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="compatibility" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="glfw" type="CMakeRunConfiguration" factoryName="Application" folderName="GLFW3" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="glfw" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tenditor" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="tenditor" CONFIG_NAME="default" RUN_TARGET_PROJECT_NAME="TenTrillionGameEngine" RUN_TARGET_NAME="tenditor">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tentrillion_error_reporter" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="tentrillion_error_reporter" CONFIG_NAME="default" RUN_TARGET_PROJECT_NAME="TenTrillionGameEngine" RUN_TARGET_NAME="tentrillion_error_reporter">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tentrillion_math" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="tentrillion_math" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="tentrillionvulkan" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="tentrillionvulkan" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="uninstall" type="CMakeRunConfiguration" factoryName="Application" folderName="GLFW3" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="uninstall" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="update_mappings" type="CMakeRunConfiguration" factoryName="Application" folderName="GLFW3" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="update_mappings" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="volk" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="volk" CONFIG_NAME="default">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake Application.compatibility" />
+      <item itemvalue="CMake Application.uninstall" />
+      <item itemvalue="CMake Application.glfw" />
+      <item itemvalue="CMake Application.update_mappings" />
+      <item itemvalue="CMake Application.tentrillion_error_reporter" />
+      <item itemvalue="CMake Application.tentrillion_math" />
+      <item itemvalue="CMake Application.tentrillionvulkan" />
+      <item itemvalue="CMake Application.volk" />
+      <item itemvalue="CMake Application.tenditor" />
+    </list>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_error_reporter&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:default&quot;
+      },
+      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_math&quot;,
+        &quot;cmake&quot;: &quot;CMakeBuildProfile:default&quot;
+      },
+      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_math&quot;,
+        &quot;cmake&quot;: null
+      },
+      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_error_reporter&quot;,
+        &quot;cmake&quot;: null
+      },
+      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 11
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="adcd9c18-985b-462e-943a-a3fdb75b1955" name="Changes" comment="" />
+      <created>1796829653740</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796829653740</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+</project>

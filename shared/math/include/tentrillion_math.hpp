@@ -58,7 +58,7 @@ class tentrillion_vector {
 	 *
 	 * @return tentrillion_vector The normalized Vector, or a Unit Vector.
 	 */
-	tentrillion_vector normalize() const;
+	[[nodiscard]] tentrillion_vector normalize() const;
 
 	/**
 	 * @brief Get the length of the specified Vector in use for normalization
@@ -66,7 +66,7 @@ class tentrillion_vector {
 	 *
 	 * @return float Length of this Vector.
 	 */
-	template <typename T> T magnitude() const;
+	[[nodiscard]] float magnitude() const;
 
 	/**
 	 * @brief Returns the dot-product of two Vectors.
@@ -74,7 +74,7 @@ class tentrillion_vector {
 	 * @param other The other Vector.
 	 * @return The dot product of the two Vectors.
 	 */
-	template <typename T> T dot(const tentrillion_vector &other);
+	[[nodiscard]] float dot(const tentrillion_vector &other);
 
 	/**
 	 * @brief Returns the cross-product of two Vectors.
@@ -82,7 +82,7 @@ class tentrillion_vector {
 	 * @param other The other Vector.
 	 * @return tentrillion_vector The cross product of the two Vectors.
 	 */
-	tentrillion_vector cross(const tentrillion_vector &other) const;
+	[[nodiscard]] tentrillion_vector cross(const tentrillion_vector &other) const;
 
 	/**
 	 * @brief Calculate the angle between two Vectors.
@@ -91,7 +91,7 @@ class tentrillion_vector {
 	 * @return float The angle between the two Vectors by the dot and cross
 	 * products.
 	 */
-	template <typename T> T angle(const tentrillion_vector &other);
+	[[nodiscard]] float angle(const tentrillion_vector &other);
 
 	/**
 	 * @brief Addition with another Vector.

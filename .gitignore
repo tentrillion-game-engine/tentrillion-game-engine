@@ -1,8 +1,6 @@
 build
 .cache
 
-# Ignore the generate config file.
-tentrillionConfig.h
-
-# Ignore macOS finder view settings files.
-.DS_Store
+# Ignore macOS finder view settings files. Along with the CMakeUserPresets.json file.
+/.DS_Store
+/CMakeUserPresets.json

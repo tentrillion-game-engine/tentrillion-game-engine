@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="QtSettings">
-    <option name="myCurrentProfile" value="Debug" />
+    <option name="myCurrentProfile" value="default" />
     <option name="mySettingsPerProfile">
       <map>
-        <entry key="Debug">
+        <entry key="default">
           <value>
             <PerProfileState>
               <option name="myQmlPath" value="$USER_HOME$/Qt/6.12.1/macos/qml" />

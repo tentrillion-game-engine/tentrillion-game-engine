@@ -13,3 +13,6 @@
 [submodule "libs/tentrillion-customary-glfw"]
 	path = libs/tentrillion-customary-glfw
 	url = https://github.com/tentrillion-game-engine/tentrillion-customary-glfw.git
+[submodule "shared/math/macosx/metal-cpp"]
+	path = shared/math/macosx/metal-cpp
+	url = https://github.com/apple/metal-cpp.git
