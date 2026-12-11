@@ -21,7 +21,7 @@ set(GLFW_BUILD_TESTS OFF CACHE BOOL "" FORCE)
 set(GLFW_BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 
 if(CMAKE_BUILD_TYPE EQUAL "Debug")
-
+  add_compile_definitions("TENTRILLION_DEBUG")
 endif()
 
 

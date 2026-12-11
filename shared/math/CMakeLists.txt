@@ -5,8 +5,21 @@
 # Copyright (c) 2026 Thefirey33
 
 if(NOT APPLE)
-        find_package(CUDAToolkit REQUIRED)
+        find_package(CUDAToolkit)
         find_package(OpenCL REQUIRED)
+
+        if(NOT CUDAToolkit_FOUND)
+                message("ATTENTION: If you are using an NVIDIA based graphics card, having the CUDA Toolkit is strongly recommended!")
+        else()
+                set(TENTRILLION_NVIDIA_CUDA_LIBRARY_DEFINES
+                        CUDA::cudart
+                        CUDA::cublas
+                        CUDA::cufft
+                        CUDA::curand
+                        CUDA::cusolver
+                )
+        endif()
+
 else()
         find_library(MetalLibrary Metal REQUIRED)
         find_library(QuartzCoreLibrary QuartzCore REQUIRED)
@@ -23,15 +36,14 @@ set(TENTRILLION_MATH_LIBRARY_TARGETS
 set(TENTRILLION_MATH_LIBRARY "tentrillion_math")
 add_library(${TENTRILLION_MATH_LIBRARY} SHARED ${TENTRILLION_MATH_LIBRARY_TARGETS})
 target_include_directories(${TENTRILLION_MATH_LIBRARY} PRIVATE
+        $<$<BOOL:${APPLE}>:${CMAKE_CURRENT_SOURCE_DIR}/macosx/metal-cpp>
+        $<$<BOOL:${CUDAToolkit_FOUND}>:${CUDAToolkit_INCLUDE_DIRS}>
         $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
-        $<${APPLE}:${CMAKE_CURRENT_SOURCE_DIR}/macosx/metal-cpp>
         $<INSTALL_INTERFACE:/shared/math/include>
+        ${OpenCL_INCLUDE_DIRS}
 )
-
-if (APPLE)
-        target_link_libraries(${TENTRILLION_MATH_LIBRARY} PRIVATE
-                ${MetalLibrary}
-                ${QuartzCoreLibrary}
-                ${FoundationLibrary}
-        )
-endif ()
+target_link_libraries(${TENTRILLION_MATH_LIBRARY} PRIVATE
+        $<$<BOOL:${APPLE}>:"${MetalLibrary} ${QuartzCoreLibrary} ${FoundationLibrary}">
+        $<$<BOOL:${CUDAToolkit_FOUND}>:${TENTRILLION_NVIDIA_CUDA_LIBRARY_DEFINES}>
+        ${OpenCL_LIBRARIES}
+)
