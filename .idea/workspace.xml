@@ -5,6 +5,7 @@
   </component>
   <component name="BackendCodeEditorMiscSettings">
     <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/LiveTemplatesHousekeeping/HotspotSessionHintIsShown/@EntryValue" value="true" type="bool" />
   </component>
   <component name="CMakePresetLoader">{
   &quot;useNewFormat&quot;: true
@@ -37,26 +38,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="adcd9c18-985b-462e-943a-a3fdb75b1955" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CMakePresets.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/shared/math/macosx/metal-cpp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/shared/math/macosx/vectors.metal" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/shared/math/src/tentrillion_math.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitmodules" beforeDir="false" afterPath="$PROJECT_DIR$/.gitmodules" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/QtSettings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/QtSettings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/discord.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/tentrillion-game-engine.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/tentrillion-game-engine.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shared/math/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/shared/math/CMakeLists.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/shared/math/basic/tentrillion_math.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/shared/math/basic/tentrillion_math.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/shared/math/include/tentrillion_math.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/editor/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/editor/CMakeLists.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,6 +52,7 @@
   <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:default" />
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -82,63 +66,66 @@
     &quot;accountId&quot;: &quot;891f2992-9aa6-4282-801d-d218dc70cf60&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$USER_HOME$/Qt/6.12.1/macos/lib/cmake/Qt6Core/Qt6CoreMacros.cmake" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000001017721627" />
-      <entry key="S10" value="1.0008467777066559" />
-      <entry key="S30" value="1.4927938690969305" />
-      <entry key="S60" value="3.772286298525871" />
-      <entry key="M2" value="9.88412208532182" />
-      <entry key="M5" value="31.515573715931403" />
-      <entry key="M10" value="55.270672748861855" />
-      <entry key="M15" value="68.02240161462643" />
-      <entry key="M30" value="84.52568602954052" />
-      <entry key="H1" value="94.55035933702403" />
-      <entry key="H2" value="100.08413671862765" />
-      <entry key="H4" value="102.99258508721088" />
-      <entry key="D1" value="105.49174000855103" />
-      <entry key="W1" value="105.92721739704149" />
+      <entry key="MS100" value="1.0001162888181205" />
+      <entry key="MS500" value="1.163925516427376" />
+      <entry key="S2" value="1.8885311546367056" />
+      <entry key="S5" value="2.9111077604495206" />
+      <entry key="S10" value="4.243912732467995" />
+      <entry key="S30" value="7.447795535640255" />
+      <entry key="S60" value="10.23527841397879" />
+      <entry key="M2" value="13.713284555217454" />
+      <entry key="M5" value="23.47346134143062" />
+      <entry key="M10" value="43.70498576692425" />
+      <entry key="M15" value="59.71877634971682" />
+      <entry key="M30" value="86.0553445212902" />
+      <entry key="H1" value="105.19797597599637" />
+      <entry key="H2" value="116.79265728190357" />
+      <entry key="H4" value="123.18082793267797" />
+      <entry key="D1" value="128.8322788077305" />
+      <entry key="W1" value="129.83240176131417" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.5439315555772144E-73" />
-      <entry key="S2" value="8.919469766995896E-19" />
-      <entry key="S5" value="8.695436354274116E-8" />
-      <entry key="S10" value="4.1327898284475984E-4" />
-      <entry key="S30" value="0.11919121810387122" />
-      <entry key="S60" value="0.5618068804922908" />
-      <entry key="M2" value="1.7677158000864899" />
-      <entry key="M5" value="6.23000934975769" />
-      <entry key="M10" value="11.55255068898277" />
-      <entry key="M15" value="14.560361786319456" />
-      <entry key="M30" value="18.581614102277136" />
-      <entry key="H1" value="21.086789766604685" />
-      <entry key="H2" value="22.48815057414168" />
-      <entry key="H4" value="23.229693883713388" />
-      <entry key="D1" value="23.86956781705261" />
-      <entry key="W1" value="23.98131600871584" />
+      <entry key="MS100" value="1.7608528909421932E-24" />
+      <entry key="MS500" value="1.849026512027941E-5" />
+      <entry key="S2" value="0.11009512632491256" />
+      <entry key="S5" value="0.801014975986943" />
+      <entry key="S10" value="1.8360675925209273" />
+      <entry key="S30" value="4.1167294907572165" />
+      <entry key="S60" value="5.530620363515469" />
+      <entry key="M2" value="6.777168431571585" />
+      <entry key="M5" value="9.020278142428602" />
+      <entry key="M10" value="13.301309382816282" />
+      <entry key="M15" value="16.80690337911133" />
+      <entry key="M30" value="22.746714625688035" />
+      <entry key="H1" value="27.16840881495529" />
+      <entry key="H2" value="29.881466153117618" />
+      <entry key="H4" value="31.386287168340722" />
+      <entry key="D1" value="32.72314324649866" />
+      <entry key="W1" value="32.96025081695811" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.17313868351386558" />
-      <entry key="MS500" value="0.7041721134560404" />
-      <entry key="S2" value="0.9160511105317987" />
-      <entry key="S5" value="0.9655348603253676" />
-      <entry key="S10" value="0.983822424613106" />
-      <entry key="S30" value="1.5991401839059534" />
-      <entry key="S60" value="4.312964894160244" />
-      <entry key="M2" value="11.622246338808633" />
-      <entry key="M5" value="37.70563368899645" />
-      <entry key="M10" value="66.78565195919424" />
-      <entry key="M15" value="82.55091455495594" />
-      <entry key="M30" value="103.08676028954073" />
-      <entry key="H1" value="115.62542520378953" />
-      <entry key="H2" value="122.5660163139934" />
-      <entry key="H4" value="126.21903494326197" />
-      <entry key="D1" value="129.36075151659978" />
-      <entry key="W1" value="129.90845354252687" />
+      <entry key="MS100" value="0.9013545440185168" />
+      <entry key="MS500" value="1.1397663943656897" />
+      <entry key="S2" value="1.9764321877497495" />
+      <entry key="S5" value="3.6634590562410105" />
+      <entry key="S10" value="6.017095200247682" />
+      <entry key="S30" value="11.506861328994392" />
+      <entry key="S60" value="15.724167791823719" />
+      <entry key="M2" value="20.463467086503226" />
+      <entry key="M5" value="32.47353911831403" />
+      <entry key="M10" value="56.98320066745812" />
+      <entry key="M15" value="76.50274115722011" />
+      <entry key="M30" value="108.78403685020324" />
+      <entry key="H1" value="132.35489586179318" />
+      <entry key="H2" value="146.66761310446688" />
+      <entry key="H4" value="154.56364675710017" />
+      <entry key="D1" value="161.55481236232225" />
+      <entry key="W1" value="162.79256467694805" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -156,35 +143,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
-    &quot;CidrDebugProfileConversion262&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;vulkan-implementation&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "cmake.workspace.lastReloadFailed": "true",
+    "git-widget-placeholder": "vulkan-implementation",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "CMakeSettings"
   }
-}</component>
-  <component name="RunManager" selected="CMake Application.tentrillion_math">
-    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+}]]></component>
+  <component name="RunManager" selected="CMake Application.tenditor">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
       <method v="2">
-        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
       </method>
     </configuration>
     <configuration name="compatibility" type="CMakeRunConfiguration" factoryName="Application" folderName="ExternalProjectTargets/compatibility" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="compatibility" CONFIG_NAME="default">
@@ -244,39 +232,18 @@
       <item itemvalue="CMake Application.tenditor" />
     </list>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_error_reporter&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:default&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.tentrillion_math",
+        "cmake": "CMakeBuildProfile:default"
       },
-      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
-    },
-    {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_math&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:default&quot;
-      },
-      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
-    },
-    {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_math&quot;,
-        &quot;cmake&quot;: null
-      },
-      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
-    },
-    {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.tentrillion_error_reporter&quot;,
-        &quot;cmake&quot;: null
-      },
-      &quot;second&quot;: &quot;12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317&quot;
+      "second": "12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317"
     }
   ],
-  &quot;modificationCount&quot;: 11
-}</component>
+  "modificationCount": 14
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="adcd9c18-985b-462e-943a-a3fdb75b1955" name="Changes" comment="" />
