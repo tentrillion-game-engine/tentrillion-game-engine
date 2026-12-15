@@ -43,6 +43,8 @@ class tenvulkan {
 	 */
 	VkInstance &get_vk_instance() { return this->vk_instance; }
 
+
+
 #ifdef __linux__
 	/**
 	 * @brief Get the current windowing manager.

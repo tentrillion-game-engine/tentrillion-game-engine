@@ -37,9 +37,15 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="adcd9c18-985b-462e-943a-a3fdb75b1955" name="Changes" comment="">
+    <list default="true" id="adcd9c18-985b-462e-943a-a3fdb75b1955" name="Changes" comment="Fix slight issue with CMake.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/editor/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/editor/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/include/tenvulkan.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/include/tenvulkan.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/include/tenvulkan_device.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/include/tenvulkan_device.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/include/tenvulkan_errors.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/include/tenvulkan_errors.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/include/tenvulkan_queue.hpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/include/tenvulkan_queue.hpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/src/tenvulkan.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/src/tenvulkan.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/src/tenvulkan_device.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/src/tenvulkan_device.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vulkan/src/tenvulkan_queue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/vulkan/src/tenvulkan_queue.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +56,9 @@
     <option name="formatViaClangd" value="false" />
   </component>
   <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:default" />
+  <component name="FormatOnSaveOptions">
+    <option name="myRunOnSave" value="true" />
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
@@ -68,65 +77,69 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$USER_HOME$/Qt/6.12.1/macos/lib/cmake/Qt6Core/Qt6CoreMacros.cmake" root0="FORCE_HIGHLIGHTING" />
+    <setting file="mock:///Dummy.cpp" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0001162888181205" />
-      <entry key="MS500" value="1.163925516427376" />
-      <entry key="S2" value="1.8885311546367056" />
-      <entry key="S5" value="2.9111077604495206" />
-      <entry key="S10" value="4.243912732467995" />
-      <entry key="S30" value="7.447795535640255" />
-      <entry key="S60" value="10.23527841397879" />
-      <entry key="M2" value="13.713284555217454" />
-      <entry key="M5" value="23.47346134143062" />
-      <entry key="M10" value="43.70498576692425" />
-      <entry key="M15" value="59.71877634971682" />
-      <entry key="M30" value="86.0553445212902" />
-      <entry key="H1" value="105.19797597599637" />
-      <entry key="H2" value="116.79265728190357" />
-      <entry key="H4" value="123.18082793267797" />
-      <entry key="D1" value="128.8322788077305" />
-      <entry key="W1" value="129.83240176131417" />
+      <entry key="MS100" value="1.7363371185428846" />
+      <entry key="MS500" value="4.771611570329099" />
+      <entry key="S2" value="10.92491428797604" />
+      <entry key="S5" value="14.994768602038146" />
+      <entry key="S10" value="17.696562356080808" />
+      <entry key="S30" value="22.9403782247544" />
+      <entry key="S60" value="27.33689781262181" />
+      <entry key="M2" value="32.91266807253575" />
+      <entry key="M5" value="60.63578333972265" />
+      <entry key="M10" value="137.8010767446154" />
+      <entry key="M15" value="226.85946423068677" />
+      <entry key="M30" value="450.58122197828675" />
+      <entry key="H1" value="695.5826550712252" />
+      <entry key="H2" value="888.3460647454131" />
+      <entry key="H4" value="1011.5522295311547" />
+      <entry key="D1" value="1131.767646809564" />
+      <entry key="W1" value="1154.204774742106" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.7608528909421932E-24" />
-      <entry key="MS500" value="1.849026512027941E-5" />
-      <entry key="S2" value="0.11009512632491256" />
-      <entry key="S5" value="0.801014975986943" />
-      <entry key="S10" value="1.8360675925209273" />
-      <entry key="S30" value="4.1167294907572165" />
-      <entry key="S60" value="5.530620363515469" />
-      <entry key="M2" value="6.777168431571585" />
-      <entry key="M5" value="9.020278142428602" />
-      <entry key="M10" value="13.301309382816282" />
-      <entry key="M15" value="16.80690337911133" />
-      <entry key="M30" value="22.746714625688035" />
-      <entry key="H1" value="27.16840881495529" />
-      <entry key="H2" value="29.881466153117618" />
-      <entry key="H4" value="31.386287168340722" />
-      <entry key="D1" value="32.72314324649866" />
-      <entry key="W1" value="32.96025081695811" />
+      <entry key="MS100" value="5.213493528167354E-124" />
+      <entry key="MS500" value="2.8527129525547327E-25" />
+      <entry key="S2" value="1.2751474529528045E-6" />
+      <entry key="S5" value="0.007941393776932792" />
+      <entry key="S10" value="0.15383545126596188" />
+      <entry key="S30" value="1.2266233996887204" />
+      <entry key="S60" value="2.193799090637456" />
+      <entry key="M2" value="3.58164441436527" />
+      <entry key="M5" value="10.317948764406601" />
+      <entry key="M10" value="25.360429166082852" />
+      <entry key="M15" value="41.05520912807423" />
+      <entry key="M30" value="80.87194551357712" />
+      <entry key="H1" value="127.19830137457154" />
+      <entry key="H2" value="165.44133882485582" />
+      <entry key="H4" value="190.56097314348986" />
+      <entry key="D1" value="215.50504161304448" />
+      <entry key="W1" value="220.2039089094481" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9013545440185168" />
-      <entry key="MS500" value="1.1397663943656897" />
-      <entry key="S2" value="1.9764321877497495" />
-      <entry key="S5" value="3.6634590562410105" />
-      <entry key="S10" value="6.017095200247682" />
-      <entry key="S30" value="11.506861328994392" />
-      <entry key="S60" value="15.724167791823719" />
-      <entry key="M2" value="20.463467086503226" />
-      <entry key="M5" value="32.47353911831403" />
-      <entry key="M10" value="56.98320066745812" />
-      <entry key="M15" value="76.50274115722011" />
-      <entry key="M30" value="108.78403685020324" />
-      <entry key="H1" value="132.35489586179318" />
-      <entry key="H2" value="146.66761310446688" />
-      <entry key="H4" value="154.56364675710017" />
-      <entry key="D1" value="161.55481236232225" />
-      <entry key="W1" value="162.79256467694805" />
+      <entry key="MS100" value="1.5280570950857328" />
+      <entry key="MS500" value="4.6364449962342205" />
+      <entry key="S2" value="10.829155405442613" />
+      <entry key="S5" value="14.89252758460436" />
+      <entry key="S10" value="17.701574385105868" />
+      <entry key="S30" value="24.017290075273127" />
+      <entry key="S60" value="29.421560588134664" />
+      <entry key="M2" value="36.42055738292382" />
+      <entry key="M5" value="70.89536654813091" />
+      <entry key="M10" value="163.09897951369754" />
+      <entry key="M15" value="267.8494661905853" />
+      <entry key="M30" value="531.3909164177825" />
+      <entry key="H1" value="822.7324862454545" />
+      <entry key="H2" value="1053.7559158993604" />
+      <entry key="H4" value="1202.0950525853461" />
+      <entry key="D1" value="1347.2692621062736" />
+      <entry key="W1" value="1374.4081833313885" />
     </decayedShown>
+  </component>
+  <component name="OptimizeOnSaveOptions">
+    <option name="myRunOnSave" value="true" />
   </component>
   <component name="ProjectApplicationVersion">
     <option name="ide" value="CLion" />
@@ -154,9 +167,10 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
-    "cmake.workspace.lastReloadFailed": "true",
+    "code.cleanup.on.save": "true",
     "git-widget-placeholder": "vulkan-implementation",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
@@ -166,13 +180,14 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "CMakeSettings"
+    "rearrange.code.on.save": "true",
+    "settings.editor.selected.configurable": "actions.on.save"
   }
 }]]></component>
-  <component name="RunManager" selected="CMake Application.tenditor">
-    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+  <component name="RunManager" selected="CMake Application.tentrillionvulkan">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
       <method v="2">
-        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
     <configuration name="compatibility" type="CMakeRunConfiguration" factoryName="Application" folderName="ExternalProjectTargets/compatibility" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="TenTrillionGameEngine" TARGET_NAME="compatibility" CONFIG_NAME="default">
@@ -236,13 +251,34 @@
   "profileIdByStamp": [
     {
       "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.tentrillionvulkan",
+        "cmake": "CMakeBuildProfile:default"
+      },
+      "second": "12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317"
+    },
+    {
+      "first": {
         "##RUN_CONFIGURATION##": "CMake Application.tentrillion_math",
         "cmake": "CMakeBuildProfile:default"
       },
       "second": "12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317"
+    },
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.tenditor",
+        "cmake": "CMakeBuildProfile:default"
+      },
+      "second": "12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317"
+    },
+    {
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.tenditor",
+        "cmake": null
+      },
+      "second": "12d0b5e7-1c5a-4c87-8f2c-6df40cbfb317"
     }
   ],
-  "modificationCount": 14
+  "modificationCount": 23
 }]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -262,5 +298,9 @@
     <isAutomaticFoundErrors value="true" />
     <isAutomaticReloadCMake value="true" />
     <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Fix slight issue with CMake." />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix slight issue with CMake." />
   </component>
 </project>
