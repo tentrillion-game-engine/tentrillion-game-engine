@@ -9,22 +9,54 @@ manually.
 
 ## Sections
 
-The TenTrillion Game Engine is split into different sections depending on which renderer is used for the specified section.
+The TenTrillion Game Engine is split into different sections depending on which renderer is used for the specified
+section.
 
-- `/vulkan` - is the Vulkan/TenVulkan library. This is for the Vulkan Backend, the primary and main backend of the engine.
+- `/vulkan` - is the Vulkan/TenVulkan library. This is for the Vulkan Backend, the primary and main backend of the
+  engine.
 
 - `/opengl` - is the OpenGL/TenGL library. This is for the OpenGL Backend, the secondary backend of the engine.
 
-- `/directx` - is the DirectX/TenX library. This is for the DirectX Backend, the secondary backend of the engine for users that use Windows.
+- `/directx` - is the DirectX/TenX library. This is for the DirectX Backend, the secondary backend of the engine for
+  users that use Windows.
 
-- `/compat` - is the Compatibility library. This is for the old DirectX/OpenGL Backends, the optional backend of the engine.
+- `/compat` - is the Compatibility library. This is for the old DirectX/OpenGL Backends, the optional backend of the
+  engine.
 
-- `/editor` - is the Editor of the TenTrillion that allows you to easily make games. _Your computer must be compatible with all the backends of your specified platform. For example, Windows users' computers' must support DirectX, Vulkan and OpenGL, meanwhile Linux users' computers' must support Vulkan and OpenGL._
+- `/editor` - is the Editor of the TenTrillion that allows you to easily make games. _Your computer must be compatible
+  with all the backends of your specified platform. For example, Windows users' computers' must support DirectX, Vulkan
+  and OpenGL, meanwhile Linux users' computers' must support Vulkan and OpenGL._
 
 ## Details about DRM/WDDI Control
 
-The TenTrillion Game Engine has the ability to take over a specified display and use it completely for rendering, for maximum performance. This is for Vulkan users only,
-as of now. This is achieved by grabbing DRM directly from the Linux Kernel, or the WDDI from the Windows NT Driver Model.
+The TenTrillion Game Engine has the ability to take over a specified display and use it completely for rendering, for
+maximum performance. This is for Vulkan users only,
+as of now. This is achieved by grabbing DRM directly from the Linux Kernel, or the WDDI from the Windows NT Driver
+Model.
+
+## ez-Compile
+
+The TenTrillion has an option to easily get you started using Docker!
+
+Instead of installing all the dependencies and
+configuration yourself,
+you can use the Docker Engine to compile the engine for you!
+
+### Requirements
+
+Get docker for your specified Linux Distribution.
+
+### Build
+
+Run the docker command:
+
+```shell
+docker build --rm --target export --output type=local,dest=./build .
+```
+
+And with that, you are done!
+
+Congratulations, you have successfully compiled the TenTrillion!
 
 ## Requirements
 

@@ -1,4 +1,8 @@
 #include "tenvulkan_device.hpp"
+
+#include <algorithm>
+#include <cstring>
+
 #include "tentrillion_constants.hpp"
 #include "tenvulkan.hpp"
 #include "tenvulkan_errors.hpp"
@@ -41,12 +45,18 @@ VkDevice m_tentrillion_internal_create_vk_device(VkPhysicalDevice physical_devic
 {
 }
 
+constexpr std::array<const char*, 2> tenvulkan_required_extensions = {
+    VK_KHR_SWAPCHAIN_EXTENSION_NAME
+};
+
 /**
  * Creates a VkDevice using an automated process to detect the best graphics adapter.
  * @return
  */
 VkDevice tenvulkan_device::vk_create_device()
 {
+    // NOTE: It might be a better idea to move all the current checks to the internal function.
+    // Might think about this later.
     using candidate_pair = std::pair<int, tenvulkan_physical_device_properties*>;
     struct candidate_pair_comparison
     {
@@ -93,28 +103,57 @@ VkDevice tenvulkan_device::vk_create_device()
         };
         vkGetPhysicalDeviceFeatures2(physical_device, &vk_physical_device_features);
 
+        // Query the current VkPhysicalDevice's Extension properties.
+        uint32_t device_extension_properties_count{};
+        vkEnumerateDeviceExtensionProperties(physical_device, nullptr, &device_extension_properties_count, nullptr);
+        auto device_extension_properties = std::vector<VkExtensionProperties>(device_extension_properties_count);
+        vkEnumerateDeviceExtensionProperties(physical_device, nullptr, &device_extension_properties_count,
+                                             device_extension_properties.data());
+
+
         // Query the VK_QUEUE_GRAPHICS_BIT support from the driver.
         std::vector<VkQueueFamilyProperties2> current_family_properties =
             tenvulkan_queue::get_physical_device_queue_family_properties(physical_device);
 
-
-        // Check if the graphics device supports at least Vulkan 1.3, otherwise the device is skipped!
+        // This is the largest pre-check of the TenTrillion Vulkan API's initialization phase.
+        // This is to make sure that the engine is able to load properly without encountering any exception.
+        //
+        // Checks:
+        //  1. Check if the current Queue Family supports VK_QUEUE_GRAPHICS_BIT.
+        //  2. Check if the VkPhysicalDevice supports the Geometry Shader.
+        //  3. Check if the Vulkan API version is at least 1.3.
+        //  4. Check if the VkPhysicalDevice supports the required extensions.
+        //
         if (auto received_vk_queue_support = std::find_if(current_family_properties.begin(),
                                                           current_family_properties.end(),
+                                                          // Checks if the current Queue family supports VK_QUEUE_GRAPHICS_BIT, the flag for the Graphics system.
                                                           [](const VkQueueFamilyProperties2& inner_pr)
                                                           {
                                                               return inner_pr.queueFamilyProperties.queueFlags &
                                                                   VK_QUEUE_GRAPHICS_BIT;
-                                                          }); received_vk_queue_support == current_family_properties.
-            end() || !vk_physical_device_features.features.
-                                                  geometryShader ||
-            vk_physical_device_properties.properties.apiVersion
-            < VK_API_VERSION_1_3)
+                                                          });
+            received_vk_queue_support == current_family_properties.end() ||
+            !vk_physical_device_features.features.geometryShader ||
+            vk_physical_device_properties.properties.apiVersion < VK_API_VERSION_1_3 ||
+            std::none_of(tenvulkan_required_extensions.begin(),
+                         tenvulkan_required_extensions.end(),
+                         // This is for making sure that the API is able to be actually loaded and the swapchain guaranteed to work.
+                         [&device_extension_properties](const auto& extension_name)
+                         {
+                             // Check if any of the specified extensions match the wanted extension.
+                             // If it does, stop attempting to pull anymore extensions from the vector and continue onwards.
+                             return std::any_of(
+                                 device_extension_properties.begin(),
+                                 device_extension_properties.end(),
+                                 [&extension_name](const VkExtensionProperties& properties)
+                                 {
+                                     return std::strcmp(
+                                         extension_name, properties.extensionName) == 0;
+                                 });
+                         }))
             continue;
         else
-        {
             current_device_properties.vk_queue_family_properties_reference = *received_vk_queue_support;
-        }
 
 
         // Add the current specified device to the queue.

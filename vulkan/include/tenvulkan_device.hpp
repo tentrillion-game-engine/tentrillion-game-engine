@@ -21,57 +21,28 @@ struct m_tenvulkan_device
 struct tenvulkan_physical_device_properties
 {
     /**
-     *
+     * The current Queue Family's Properties. Or rather, a reference to it.
      */
     VkQueueFamilyProperties2 vk_queue_family_properties_reference;
 
     /**
-     *
+     * The current Physical Device that is representing the current GPU. Or rather, a reference to it.
      */
     VkPhysicalDevice vk_physical_device_reference;
+
+    /**
+     * the current Vulkan Driver Identification. This is the current type of the Driver the TenTrillion is dealing with.
+     */
     VkDriverId driver_identification;
 #ifdef __linux__
+
+    /**
+     * Does the Physical Vulkan Device support DRM? If it does, this flag will be `true`.
+     */
     bool physical_device_supports_drm;
 #endif
 };
 
-/**
- * @brief Fetches the features for a specified VkPhysicalDevice.
- *
- * @param current_physical_device The VkPhysicalDevice to query the features.
- * for.
- * @return VkPhysicalDeviceFeatures2 The features of this physical device.
- */
-inline VkPhysicalDeviceFeatures2
-get_device_features(VkPhysicalDevice current_physical_device)
-{
-    VkPhysicalDeviceFeatures2 vk_physical_device_features{
-        .sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_FEATURES_2
-    };
-
-    vkGetPhysicalDeviceFeatures2(current_physical_device,
-                                 &vk_physical_device_features);
-
-    return vk_physical_device_features;
-}
-
-/**
- * @brief Fetches the properties for a specified VkPhysicalDevice.
- *
- * @param current_physical_device The VkPhysicalDevice to query the properties.
- * @return VkPhysicalDeviceProperties2 The properties of this physical device.
- */
-inline VkPhysicalDeviceProperties2
-get_device_properties(VkPhysicalDevice current_physical_device)
-{
-    VkPhysicalDeviceProperties2 vk_physical_properties{
-        .sType = VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROPERTIES_2
-    };
-
-    vkGetPhysicalDeviceProperties2(current_physical_device,
-                                   &vk_physical_properties);
-    return vk_physical_properties;
-}
 
 class tenvulkan;
 class tenvulkan_queue;
